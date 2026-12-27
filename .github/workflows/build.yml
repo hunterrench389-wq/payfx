@@ -10,5 +10,6 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '9.5.0' }
       - run: gradle build
+        working-directory: payfx-mod-1.21.11
       - uses: actions/upload-artifact@v4
-        with: { name: payfx-jar, path: build/libs/*.jar }
+        with: { name: payfx-jar, path: payfx-mod-1.21.11/build/libs/*.jar }

@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "payfx",
+  "version": "1.0.0",
+  "name": "PayFX",
+  "description": "Epic animations when someone pays you on DonutSMP.",
+  "environment": "client",
+  "entrypoints": { "client": ["me.payfx.PayFx"] },
+  "depends": { "fabricloader": ">=0.18.0", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
